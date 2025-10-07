@@ -10,9 +10,7 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           {/* Brand */}
           <div>
-            <h3 className="text-2xl font-heading font-bold text-gradient-gold mb-4">
-              APT Centre
-            </h3>
+            <h3 className="text-2xl font-heading font-bold text-gradient-gold mb-4">APT Centre</h3>
             <p className="text-muted-foreground mb-4">
               South Sudan's premier events venue for weddings, conferences, and celebrations.
             </p>
@@ -101,7 +99,7 @@ const Footer = () => {
           <p className="text-sm">
             Designed and Built by{" "}
             <a
-              href="https://www.linkedin.com/in/simon-akuien-atem"
+              href="https://www.linkedin.com/in/simon-akuien-atem-710895290/"
               target="_blank"
               rel="noopener noreferrer"
               className="text-primary hover:text-primary/80 transition-colors font-medium"

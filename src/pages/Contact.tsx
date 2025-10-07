@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
-import { MapPin, Phone, Mail, Clock, Facebook, Linkedin } from "lucide-react";
+import { MapPin, Phone, Mail, Clock, Facebook, Linkedin, MessageCircle } from "lucide-react";
+import PageBadge from "@/components/PageBadge";
 import heroImage from "@/assets/hero-wedding.jpg";
 
 const Contact = () => {
@@ -16,6 +17,7 @@ const Contact = () => {
           <div className="absolute inset-0 bg-black/70" />
         </div>
         <div className="relative z-10 text-center px-4">
+          <PageBadge icon={MessageCircle} message="Let's Plan Your Perfect Event Together" />
           <motion.h1
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}

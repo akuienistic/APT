@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
-import { Award, Users, Calendar, Heart } from "lucide-react";
+import { Award, Users, Calendar, Heart, BookOpen } from "lucide-react";
+import PageBadge from "@/components/PageBadge";
 import heroImage from "@/assets/hero-wedding.jpg";
 import outdoorVenue from "@/assets/outdoor-venue.jpg";
 import conferenceHall from "@/assets/conference-hall.jpg";
@@ -26,6 +27,7 @@ const About = () => {
           <div className="absolute inset-0 bg-black/70" />
         </div>
         <div className="relative z-10 text-center px-4">
+          <PageBadge icon={BookOpen} message="Discover Our Story & Excellence" />
           <motion.h1
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}

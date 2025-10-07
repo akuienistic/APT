@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import VenueCard from "@/components/VenueCard";
-import { Mic, Utensils, Palette, Music } from "lucide-react";
+import PageBadge from "@/components/PageBadge";
+import { Mic, Utensils, Palette, Music, Building2 } from "lucide-react";
 import heroImage from "@/assets/hero-wedding.jpg";
 import outdoorVenue from "@/assets/outdoor-venue.jpg";
 import conferenceHall from "@/assets/conference-hall.jpg";
@@ -82,6 +83,7 @@ const Venues = () => {
           <div className="absolute inset-0 bg-black/70" />
         </div>
         <div className="relative z-10 text-center px-4">
+          <PageBadge icon={Building2} message="Explore Our Premium Event Spaces" />
           <motion.h1
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}

@@ -14,7 +14,8 @@ import {
   SelectValue,
 } from "@/components/ui/select";
 import { useToast } from "@/hooks/use-toast";
-import { Calendar, Users, MapPin } from "lucide-react";
+import PageBadge from "@/components/PageBadge";
+import { Calendar, Users, MapPin, CalendarDays } from "lucide-react";
 import heroImage from "@/assets/hero-wedding.jpg";
 
 const bookingSchema = z.object({
@@ -74,6 +75,7 @@ const Booking = () => {
           <div className="absolute inset-0 bg-black/70" />
         </div>
         <div className="relative z-10 text-center px-4">
+          <PageBadge icon={CalendarDays} message="Reserve Your Perfect Event Space Today" />
           <motion.h1
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}

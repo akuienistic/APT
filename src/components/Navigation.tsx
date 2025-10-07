@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { Menu, X } from "lucide-react";
+import { Menu, X, Home, Info, MapPin, Camera, Phone } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Button } from "@/components/ui/button";
 
@@ -22,7 +22,6 @@ const Navigation = () => {
     { name: "About", path: "/about" },
     { name: "Venues", path: "/venues" },
     { name: "Gallery", path: "/gallery" },
-    { name: "Blog", path: "/blog" },
     { name: "Contact", path: "/contact" },
   ];
 
@@ -69,11 +68,6 @@ const Navigation = () => {
 
           {/* Right side buttons */}
           <div className="hidden md:flex items-center space-x-4">
-            <Link to="/admin">
-              <Button variant="ghost" className="text-foreground hover:text-primary">
-                Admin Login Portal
-              </Button>
-            </Link>
             <Link to="/booking">
               <Button variant="default" className="bg-primary text-primary-foreground hover:bg-primary/90 gold-glow">
                 Book Now
@@ -95,24 +89,39 @@ const Navigation = () => {
       <AnimatePresence>
         {isMobileMenuOpen && (
           <motion.div
-            initial={{ opacity: 0, height: 0 }}
-            animate={{ opacity: 1, height: "auto" }}
-            exit={{ opacity: 0, height: 0 }}
-            className="md:hidden glass-effect border-t border-border/50"
+            initial={{ opacity: 0, x: "100%" }}
+            animate={{ opacity: 1, x: "0%" }}
+            exit={{ opacity: 0, x: "100%" }}
+            transition={{ type: "spring", damping: 25, stiffness: 200 }}
+            className="md:hidden glass-effect border-t border-border/50 fixed top-20 right-0 w-1/2 h-screen z-40"
           >
-            <div className="container mx-auto px-4 py-6 space-y-4">
-              {navLinks.map((link) => (
-                <Link
-                  key={link.path}
-                  to={link.path}
-                  onClick={() => setIsMobileMenuOpen(false)}
-                  className={`block py-2 font-medium transition-colors ${
-                    isActive(link.path) ? "text-primary" : "text-foreground hover:text-primary"
-                  }`}
-                >
-                  {link.name}
-                </Link>
-              ))}
+            <div className="px-6 py-6 space-y-4 h-full overflow-y-auto">
+              {navLinks.map((link) => {
+                const getIcon = (name: string) => {
+                  switch (name) {
+                    case "Home": return <Home size={18} className="mr-3" />;
+                    case "About": return <Info size={18} className="mr-3" />;
+                    case "Venues": return <MapPin size={18} className="mr-3" />;
+                    case "Gallery": return <Camera size={18} className="mr-3" />;
+                    case "Contact": return <Phone size={18} className="mr-3" />;
+                    default: return null;
+                  }
+                }
+
+                return (
+                  <Link
+                    key={link.path}
+                    to={link.path}
+                    onClick={() => setIsMobileMenuOpen(false)}
+                    className={`flex items-center py-2 font-medium transition-colors ${
+                      isActive(link.path) ? "text-primary" : "text-foreground hover:text-primary"
+                    }`}
+                  >
+                    {getIcon(link.name)}
+                    {link.name}
+                  </Link>
+                );
+              })}
               <Link to="/booking" onClick={() => setIsMobileMenuOpen(false)}>
                 <Button className="w-full bg-primary text-primary-foreground hover:bg-primary/90">
                   Book Now

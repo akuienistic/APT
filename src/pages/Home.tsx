@@ -1,9 +1,10 @@
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
-import { Zap, Car, Bed, Droplets, Shield, Sparkles } from "lucide-react";
+import { Zap, Car, Bed, Droplets, Shield, Sparkles, Quote, Trophy } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import FeatureCard from "@/components/FeatureCard";
 import VenueCard from "@/components/VenueCard";
+import PageBadge from "@/components/PageBadge";
 import heroImage from "@/assets/hero-wedding.jpg";
 import outdoorVenue from "@/assets/outdoor-venue.jpg";
 import conferenceHall from "@/assets/conference-hall.jpg";
@@ -49,6 +50,7 @@ const Home = () => {
           <div className="absolute inset-0 bg-black/60" />
         </div>
         <div className="relative z-10 text-center px-4 max-w-5xl mx-auto">
+          <PageBadge icon={Trophy} message="South Sudan's Premier Events Venue Since 2013" />
           <motion.h1
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
@@ -204,7 +206,9 @@ const Home = () => {
                 transition={{ delay: index * 0.1 }}
                 className="glass-effect p-8 rounded-xl"
               >
-                <div className="text-primary text-4xl mb-4">"</div>
+                <div className="text-primary mb-4">
+                  <Quote size={32} className="opacity-60" />
+                </div>
                 <p className="text-muted-foreground mb-6">{testimonial.text}</p>
                 <div>
                   <p className="font-semibold">{testimonial.name}</p>

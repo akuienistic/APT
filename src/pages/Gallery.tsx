@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { X } from "lucide-react";
+import { X, Camera } from "lucide-react";
+import PageBadge from "@/components/PageBadge";
 import heroImage from "@/assets/hero-wedding.jpg";
 import outdoorVenue from "@/assets/outdoor-venue.jpg";
 import conferenceHall from "@/assets/conference-hall.jpg";
@@ -41,6 +42,7 @@ const Gallery = () => {
           <div className="absolute inset-0 bg-black/70" />
         </div>
         <div className="relative z-10 text-center px-4">
+          <PageBadge icon={Camera} message="See Our Beautiful Event Spaces in Action" />
           <motion.h1
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
