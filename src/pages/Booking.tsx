@@ -89,7 +89,7 @@ const Booking = () => {
             transition={{ delay: 0.2 }}
             className="text-xl text-ivory"
           >
-            Let's make your celebration unforgettable
+            Secure your preferred date and venue with our simple booking process, and let our experienced team handle every detail to ensure your event exceeds all expectations
           </motion.p>
         </div>
       </section>

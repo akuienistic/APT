@@ -34,11 +34,7 @@ const Gallery = () => {
       {/* Hero Section */}
       <section className="relative h-[50vh] flex items-center justify-center overflow-hidden mt-20">
         <div className="absolute inset-0">
-          <img
-            src={heroImage}
-            alt="Gallery"
-            className="w-full h-full object-cover"
-          />
+          <img src={heroImage} alt="Gallery" className="w-full h-full object-cover" />
           <div className="absolute inset-0 bg-black/70" />
         </div>
         <div className="relative z-10 text-center px-4">
@@ -54,15 +50,16 @@ const Gallery = () => {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.2 }}
-            className="text-xl text-ivory"
+            className="text-xl text-ivory max-w-2xl mx-auto"
           >
-            Explore our stunning event spaces
+            Browse through our curated collection of breathtaking venues and see how we've transformed ordinary spaces
+            into extraordinary settings for countless memorable celebrations
           </motion.p>
         </div>
       </section>
 
       {/* Filter Section */}
-      <section className="py-8 bg-secondary sticky top-20 z-40 border-b border-border">
+      <section className="py-8 bg-secondary border-b border-border">
         <div className="container mx-auto px-4">
           <div className="flex flex-wrap justify-center gap-4">
             {categories.map((category) => (

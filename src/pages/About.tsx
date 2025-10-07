@@ -41,7 +41,7 @@ const About = () => {
             transition={{ delay: 0.2 }}
             className="text-xl text-ivory max-w-2xl mx-auto"
           >
-            Creating Unforgettable Moments Since 2013
+            For over a decade, we've been crafting extraordinary experiences and setting the standard for luxury event hosting in South Sudan, creating cherished memories that last a lifetime
           </motion.p>
         </div>
       </section>
@@ -119,7 +119,7 @@ const About = () => {
               Our <span className="text-gradient-gold">Impact</span>
             </h2>
             <p className="text-muted-foreground text-lg">
-              Numbers that speak to our excellence
+              Concrete achievements that demonstrate our unwavering commitment to delivering exceptional events and creating lasting memories for our clients
             </p>
           </motion.div>
 

@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
-import { Zap, Car, Bed, Droplets, Shield, Sparkles, Quote, Trophy } from "lucide-react";
+import { Zap, Car, Bed, Droplets, Shield, Sparkles, Quote, Trophy, CalendarDays, Camera } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import FeatureCard from "@/components/FeatureCard";
 import VenueCard from "@/components/VenueCard";
@@ -65,7 +65,7 @@ const Home = () => {
             transition={{ duration: 0.8, delay: 0.2 }}
             className="text-xl md:text-2xl mb-8 text-ivory"
           >
-            South Sudan's Premier Events Venue
+            Experience luxury event hosting with world-class facilities, unmatched reliability, and personalized service that transforms your special occasions into unforgettable memories
           </motion.p>
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -78,6 +78,7 @@ const Home = () => {
                 size="lg"
                 className="bg-primary text-primary-foreground hover:bg-primary/90 gold-glow text-lg px-8"
               >
+                <CalendarDays size={20} className="mr-2" />
                 Book a Venue
               </Button>
             </Link>
@@ -87,6 +88,7 @@ const Home = () => {
                 variant="outline"
                 className="border-ivory text-ivory hover:bg-ivory hover:text-background text-lg px-8"
               >
+                <Camera size={20} className="mr-2" />
                 View Gallery
               </Button>
             </Link>
@@ -107,7 +109,7 @@ const Home = () => {
               Why Choose <span className="text-gradient-gold">APT Centre</span>
             </h2>
             <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-              Experience unmatched luxury and reliability for your special occasions
+              Discover why South Sudan's most discerning clients choose APT Centre for their most important celebrations, corporate events, and milestone gatherings
             </p>
           </motion.div>
 
@@ -138,7 +140,7 @@ const Home = () => {
               Our <span className="text-gradient-gold">Venues</span>
             </h2>
             <p className="text-muted-foreground text-lg">
-              Elegant spaces designed for your perfect event
+              From intimate gatherings to grand celebrations, our versatile venues combine sophisticated design with practical functionality to create the perfect backdrop for your special occasion
             </p>
           </motion.div>
 
@@ -192,7 +194,7 @@ const Home = () => {
               What Our <span className="text-gradient-gold">Clients Say</span>
             </h2>
             <p className="text-muted-foreground text-lg">
-              Don't just take our word for it
+              Hear from our satisfied clients who have experienced the APT Centre difference firsthand, from flawless wedding receptions to successful corporate conferences
             </p>
           </motion.div>
 

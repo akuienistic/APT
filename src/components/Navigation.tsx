@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { Menu, X, Home, Info, MapPin, Camera, Phone } from "lucide-react";
+import { Menu, X, Home, Info, MapPin, Camera, Phone, ArrowRight } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Button } from "@/components/ui/button";
 
@@ -71,6 +71,7 @@ const Navigation = () => {
             <Link to="/booking">
               <Button variant="default" className="bg-primary text-primary-foreground hover:bg-primary/90 gold-glow">
                 Book Now
+                <ArrowRight size={18} className="ml-2" />
               </Button>
             </Link>
           </div>
@@ -125,6 +126,7 @@ const Navigation = () => {
               <Link to="/booking" onClick={() => setIsMobileMenuOpen(false)}>
                 <Button className="w-full bg-primary text-primary-foreground hover:bg-primary/90">
                   Book Now
+                  <ArrowRight size={18} className="ml-2" />
                 </Button>
               </Link>
             </div>

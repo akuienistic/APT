@@ -97,7 +97,7 @@ const Venues = () => {
             transition={{ delay: 0.2 }}
             className="text-xl text-ivory max-w-2xl mx-auto"
           >
-            Elegant spaces designed for every occasion
+            Discover our collection of sophisticated venues, each meticulously designed to provide the perfect atmosphere for your wedding, corporate event, or special celebration
           </motion.p>
         </div>
       </section>
@@ -115,7 +115,7 @@ const Venues = () => {
               Choose Your <span className="text-gradient-gold">Perfect Space</span>
             </h2>
             <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-              From intimate gatherings to grand celebrations, we have the ideal venue for your event
+              Whether you're planning an intimate boardroom meeting for 20 or a lavish wedding reception for 800 guests, our diverse portfolio ensures you'll find the perfect space that matches your vision and exceeds your expectations
             </p>
           </motion.div>
 
@@ -147,7 +147,7 @@ const Venues = () => {
               Additional <span className="text-gradient-gold">Services</span>
             </h2>
             <p className="text-muted-foreground text-lg">
-              Complete event solutions under one roof
+              Enhance your event with our comprehensive range of professional services, from state-of-the-art audiovisual equipment to exquisite catering and bespoke décor solutions
             </p>
           </motion.div>
 
